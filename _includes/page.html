@@ -1,17 +1,19 @@
+<div class="reading-column">
+  <nav class="site-nav" aria-label="Main">
+    <a href="{{ site.BASE_PATH }}/"{% if page.title == 'Home' %} aria-current="page"{% endif %}>Home</a>
+    <a href="{{ site.BASE_PATH }}/{{ site.publications_path }}"{% if page.title == 'Publications' %} aria-current="page"{% endif %}>Publications</a>
+    <a href="{{ site.BASE_PATH }}/{{ site.conferences_path }}"{% if page.title == 'Presentations' %} aria-current="page"{% endif %}>Presentations</a>
+    <a href="{{ site.BASE_PATH }}/{{ site.teaching_path }}"{% if page.title == 'Teaching' %} aria-current="page"{% endif %}>Teaching</a>
+    <a href="{{ '/people.html' | relative_url }}"{% if page.title == 'People' %} aria-current="page"{% endif %}>People</a>
+    <a href="{{ site.BASE_PATH }}/{{ site.bio_path }}"{% if page.title == 'Bio' %} aria-current="page"{% endif %}>Bio</a>
+  </nav>
 
-<div class="mobile-hide page-header" style=" margin-left: 0.75cm; margin-bottom: 1cm;">
-    <h4>
-        <ul class="list-unstyled list-inline menu_item">
-			<li><a href="{{ site.BASE_PATH }}/" {% if page.title == 'Home' %} style="text-decoration: underline;" {% endif %}>Home</a></li>
-            <li><a href="{{ site.BASE_PATH }}/{{ site.publications_path }}" {% if page.title == 
-                'Publications' %} style="text-decoration: underline;" {% endif %}>Publications</a></li>
-            <li><a href="{{ site.BASE_PATH }}/{{ site.conferences_path }}" {% if page.title == 'Talks' %} style="text-decoration: underline;" {% endif %}>Talks</a></li>
-            <li><a href="{{ site.BASE_PATH }}/{{ site.teaching_path }}" {% if page.title == 'Teaching' %} style="text-decoration: underline;" {% endif %}>Teaching</a></li> 
-            <li><a href="{{ site.BASE_PATH }}/{{ site.bio_path }}" {% if page.title == 'Bio' %} style="text-decoration: underline;" {% endif %}>Bio</a></li>
-        </ul>
-    </h4> 
+  {% assign main_heading = page.title | default: site.author.name %}
+  {% if page.title == 'Home' %}
+    {% assign main_heading = site.author.name %}
+  {% endif %}
+  <main class="page-body" aria-labelledby="main-heading">
+    <h1 class="sr-only" id="main-heading">{{ main_heading | escape }}</h1>
+    {{ content }}
+  </main>
 </div>
-<!-- <div class="page-content"> -->
-{{ content }}
-<!-- </div> -->
-

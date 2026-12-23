@@ -1,7 +1,7 @@
 <!-- sidebar.html -->
-<header class="sidebar-header" role="banner" position ="fixed">
+<header class="sidebar-header" role="banner">
 	<a href="{{ site.BASE_PATH }}/">
-		<img src="photos/avetik_official copy.jpg" class="img-circle" width="65%" />
+		<img src="/photos/avetik_official-800.jpg" alt="Avetik Karagulyan" class="img-circle" />
 	</a>
 	<h3 class="title">
         <a href="{{ site.BASE_PATH }}/">{{ site.title }}</a>
@@ -9,49 +9,47 @@
 </header>
 
 {% if site.author.bio %}
-<div id="bio" class="text-center" style = "margin-bottom: 60px; margin-top: 40px; font-family: 'Montserrat'; font-weight: lighter;" position ="fixed" >
+<div id="bio" class="text-center">
 	<ul class="list-unstyled list-inline">
 		<li>
 			Chargé de Recherche at 
 				<p >
 					<a href="https://www.insmi.cnrs.fr/fr" style="color: #ffffff">CNRS</a> / <a href="https://l2s.centralesupelec.fr/" style="color: #ffffff">L2S</a>
 				</p>
-			</a>
 		</li>
 	</ul>
 </div>
 {% endif %}
 
-<div id="contact-list" class="text-center" style="margin-top: 60px" position ="fixed">
+<div class="contact-list text-center">
 	<ul class="list-unstyled list-inline">
 		{% if site.author.email %}
 		<li>
-			<a class="btn btn-default btn-sm sidebar-icon" href="mailto:{{ site.author.email }}">
+			<a class="btn btn-default btn-sm sidebar-icon" aria-label="Email" href="mailto:{{ site.author.email }}">
 				<i class="fa fa-envelope fa-lg"></i>
 			</a>
 		</li>
 		{% endif %}
 		{% if site.author.scholar %}
 		<li>
-			<a class="btn btn-default btn-sm sidebar-icon" href="https://scholar.google.com/{{ site.author.scholar }}">
+			<a class="btn btn-default btn-sm sidebar-icon" aria-label="Google Scholar" href="https://scholar.google.com/{{ site.author.scholar }}">
 				<i class="fa-solid fa-graduation-cap fa-lg"></i>
 			</a>
 		</li>
 		{% endif %}
 		{% if site.author.cv %}
 		<li>
-			<a class="btn btn-default btn-sm sidebar-icon" href="pdf_attachments/cv_Avetik_Karagulyan.pdf">
+			<a class="btn btn-default btn-sm sidebar-icon" aria-label="CV" href="{{ site.author.cv }}">
 				<i class="fa fa-regular fa-id-card fa-lg"></i>
 			</a>
 		</li>
 		{% endif %}
 		{% if site.author.github %}
 		<li>
-			<a class="btn btn-default btn-sm sidebar-icon" href="https://github.com/{{ site.author.github }}">
+			<a class="btn btn-default btn-sm sidebar-icon" aria-label="GitHub" href="https://github.com/{{ site.author.github }}">
 				<i class="fa-brands fa-github fa-lg"></i>
 			</a>
 		</li>
 		{% endif %}
 	</ul>
 </div>
-

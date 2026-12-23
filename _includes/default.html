@@ -1,147 +1,61 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> -->
-	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" rel="stylesheet">
+
 	<meta charset="utf-8">
-	{% if page.title %}
-	<title>{{ page.title }}</title>
-	{% endif %}
-	{% if page.description %}
-	<meta name="description" content="{{ page.description }}">
-	{% endif %}
+	<title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.author.name | escape }}</title>
+	<meta name="description" content="{{ page.description | default: site.description | escape }}">
 	<meta name="author" content="{{ site.author.name }}">
 
-	<!-- Enable responsive viewport -->
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-	<!-- Le HTML5 shim, for IE6-8 support of HTML elements -->
-	<!--[if lt IE 9]>
-	<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
-	<![endif]-->
-
-	<!-- Le styles -->
 	<link href="{{ site.BASE_PATH }}/assets/resources/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 	<link href="{{ site.BASE_PATH }}/assets/resources/font-awesome/css/font-awesome.min.css" rel="stylesheet">
-	<link href="{{ site.BASE_PATH }}/assets/resources/syntax/syntax.css" rel="stylesheet">
 	<link href="{{ site.BASE_PATH }}/assets/css/style.css" rel="stylesheet">
 
-	<!-- Le fav and touch icons -->
-	<!-- Update these with your own images
-	<link rel="shortcut icon" href="images/favicon.ico">
-	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-	<link rel="apple-touch-icon" sizes="72x72" href="images/apple-touch-icon-72x72.png">
-	<link rel="apple-touch-icon" sizes="114x114" href="images/apple-touch-icon-114x114.png">
-	-->
-
-	<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ site.BASE_PATH }}/feed.xml">
 </head>
 
-<body style="margin-right: .5cm">
-	<nav class="navbar navbar-default visible-xs" role="navigation">
-		<!-- Brand and toggle get grouped for better mobile display -->
-		<div class="navbar-header">
-			<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-				<span class="sr-only">Toggle navigation</span>
-				<span class="icon-bar"></span>
-				<span class="icon-bar"></span>
-				<span class="icon-bar"></span>
-			</button>
-		<!-- 	{% if site.author.github %}
-			<a   class="sidebar-icon" href="http://github.com/{{ site.author.github }}">
-				<i class="fa-brands fa-github"></i>
-			</a>
-			{% endif %}
-			{% if site.author.twitter %}
-			<a  class="navbar-toggle nav-link" href="http://twitter.com/{{ site.author.twitter }}">
-				<i class="fa fa-twitter"></i>
-			</a>
-			{% endif %} -->
-			<!-- {% if site.author.instagram %} -->
-		<!-- 	<a  class="navbar-toggle nav-link" href="http://instagram.com/{{ site.author.instagram }}">
-				<i class="fa fa-instagram"></i>
-			</a> -->
-			<!-- {% endif %} -->
-			<!-- {% if site.author.email %}
-			<a  href="mailto:{{ site.author.email }}">
-				<i class="fa fa-envelope"></i>
-			</a>
-			{% endif %}
-			{% if site.author.scholar %}
-			<a   href="http://scholar.google.com/{{ site.author.scholar }}">
-				<i class="fa-solid fa-graduation-cap"></i>
-			</a>
-			{% endif %}
-			{% if site.author.cv %}
-			<a  href="pdf_attachments/cv_Avetik_Karagulyan.pdf">
-			<i class="fa-regular fa-id-card"></i>
-			</a>
-			{% endif %}
-			-->
-			<!-- <a class="mek-margin"  href="{{ site.BASE_PATH }}/">
-				 <i class="fa-solid fa-house fa-lg"></i>
-			 </a>  -->
-		</div>
+<body>
 
-		<!-- Collect the nav links, forms, and other content for toggling -->
-		<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-			<ul class="nav navbar-nav">
-				<li class="active"><a  class="main_guyn" href="{{ site.BASE_PATH }}/">Home</a></li>
-				<li><a class="main_guyn" href="{{ site.BASE_PATH}}/{{ site.bio_path }}">Bio</a></li>
-				<li><a class="main_guyn" href="{{ site.BASE_PATH}}/{{ site.publications_path }}">Publications</a></li>
-				<li><a class="main_guyn" href="{{ site.BASE_PATH}}/{{ site.conferences_path }}">Talks</a></li>
-				<li><a class="main_guyn" href="{{ site.BASE_PATH}}/{{ site.teaching_path }}">Teaching</a></li>
-			</ul>
-		</div><!-- /.navbar-collapse -->
-	</nav>
-
-	<div class="col-sm-3 sidebar hidden-xs" style="{% if site.sidebar_background_image %}background: url({{site.sidebar_background_image}}) no-repeat !important;{% endif %}">
+	<div class="col-sm-3 sidebar">
 		{% include sidebar.html %}
 	</div>
 
-
 <div class="mobile-nkar"> 
-<header class="sidebar-header-mobile" role="banner" style="display: flex; align-items: center; width: 70%;">
+<header class="sidebar-header-mobile" role="banner">
     <a href="{{ site.BASE_PATH }}/">
-        <img src="photos/avetik_official copy.jpg" class="img-circle" width="120px" style="margin-right: 15px;" />
+        <img src="/photos/avetik_official-800.jpg" alt="Avetik Karagulyan" class="img-circle" width="120" />
     </a>
     <div style="display: flex; flex-direction: column; justify-content: center;">
         <h5 class="title" style="margin: 0; text-align: left;">
             <a href="{{ site.BASE_PATH }}/" style="text-decoration: none;">{{ site.title }}</a>
         </h5>
-     <!--    {% if site.author.bio %}
-        <div id="bio" style="font-family: 'Montserrat'; font-weight: lighter;font-size: 9pt; margin-left: 2px;  margin-top: -5px; color: #2c3e50;"> 
-            <a href="https://www.insmi.cnrs.fr/fr" style="color: #2c3e50; text-decoration: underline-dotted;">CNRS</a> / 
-            <a href="https://l2s.centralesupelec.fr/" style="color: #2c3e50;">L2S</a>
-        </div>
-        {% endif %} -->
 
-        <!-- Contact Buttons -->
-        <div id="contact-list" style="margin-top: 0px; text-align: left;">
-            <ul class="list-inline" style="padding: -10px; margin: -1;">
+        <div class="contact-list" style="margin-top: 0px; text-align: left;">
+            <ul class="list-inline">
                 {% if site.author.email %}
-                <li style="display: inline; margin-right: -10px;">
+                <li>
                     <a class="btn btn-default btn-xs sidebar-icon" href="mailto:{{ site.author.email }}" title="Email">
                         <i class="fa fa-envelope"></i>
                     </a>
                 </li>
                 {% endif %}
                 {% if site.author.scholar %}
-                <li style="display: inline;margin-right: -10px;">
+                <li>
                     <a class="btn btn-default btn-xs sidebar-icon" href="https://scholar.google.com/{{ site.author.scholar }}" title="Google Scholar">
                         <i class="fa-solid fa-graduation-cap"></i>
                     </a>
                 </li>
                 {% endif %}
                 {% if site.author.cv %}
-                <li style="display: inline;margin-right: -10px;">
-                    <a class="btn btn-default btn-xs sidebar-icon" href="pdf_attachments/cv_Avetik_Karagulyan.pdf" title="CV">
+                <li>
+                    <a class="btn btn-default btn-xs sidebar-icon" href="{{ site.author.cv }}" title="CV">
                         <i class="fa fa-id-card"></i>
                     </a>
                 </li>
                 {% endif %}
                 {% if site.author.github %}
-                <li style="display: inline;margin-right: -10px;">
+                <li>
                     <a class="btn btn-default btn-xs sidebar-icon" href="https://github.com/{{ site.author.github }}" title="GitHub">
                         <i class="fa-brands fa-github"></i>
                     </a>
@@ -153,16 +67,9 @@
 </header>
 </div>
 
-
-
-
-
-	<div class="col-sm-9 col-sm-offset-3">
+	<div class="col-sm-9 col-sm-offset-3 main-column">
 		{{ content }}
 	</div>
 
-	<script type="text/javascript" src="{{ site.BASE_PATH }}/assets/resources/jquery/jquery.min.js"></script>
-	<script type="text/javascript" src="{{ site.BASE_PATH }}/assets/resources/bootstrap/js/bootstrap.min.js"></script>
-	<script type="text/javascript" src="{{ site.BASE_PATH }}/assets/js/app.js"></script>
 </body>
 </html>

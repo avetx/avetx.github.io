@@ -1,49 +1,30 @@
 ---
 layout: page
 title: Teaching
-header: Teaching
-group: navigation
 ---
 
-
-
-
-<section>
-    <h5>As a Professor</h5>
-    <hr>
-    <div class="content">
-        <p>Introduction à l'apprentissage statistique, ENSAE Paris, 3rd year (M2) 2025</p>
-    <hr>
-    </div>
-</section>
-
-<section>
-    <h5>As a Teaching Assistant</h5>
-    <hr>
-
-    <div class="content">
-        <p>Introduction to Statistical Learning, Telecom Paris, 2nd year (M1) 2025 (prof. <a href="https://duckduckgo.com/?q=yann+issartel&t=brave&ia=web">Yann Issartel</a>)</p>
-        <hr>
-
-        <p>Introduction to Machine Learning, ENSAE, 2nd year (M1) 2021 (prof. <a href="https://vianney.ai/">Vianney Perchet</a>)</p>
-        <hr>
-
-        <p>Probability Theory, ENSAE, 1st year (L3) 2019, 2020 (prof. <a href="https://crest.science/user/victor-emmanuel-brunel/">Victor-Emmanuel Brunel</a>)</p>
-        <hr>
-
-        <p>Statistics 1, ENSAE, 2nd year (M1) 2020 (prof. <a href="https://adalalyan.github.io/">Arnak Dalalyan</a>)</p>
-        <hr>
-
-        <p>Measure Theory, ENSAE, 1st year (L3) 2018, 2019, 2020 (prof. <a href="https://adalalyan.github.io/">Arnak Dalalyan</a>)</p>
-        <hr>
-
-        <p>Functional and Convex Analysis, ENSAE, 1st year (L3) 2018, 2019 (prof. <a href="https://sites.google.com/site/nmariemath/">Nicolas Marie</a>)</p>
-        <hr>
-
-        <p>Statistics, American University of Armenia, 3rd year Bachelor, 2017 (prof. <a href="https://people.aua.am/team_member/michael-poghosyan/">Michael Poghosyan</a>)</p>
-        <hr>
-
-        <p>Probability Theory, American University of Armenia, 3rd year Bachelor, 2016 (prof. <a href="https://people.aua.am/team_member/michael-poghosyan/">Michael Poghosyan</a>)</p>
-        <hr>
-    </div>
-</section>
+{% assign groups = "courses,assistantships" | split: "," %}
+{% for group in groups %}
+  {% assign courses = site.data.teaching[group] | sort: "year" | reverse %}
+  {% if courses.size > 0 %}
+    <section aria-labelledby="teaching-{{ group }}">
+      <h2 id="teaching-{{ group }}">{% if group == "courses" %}Courses taught{% else %}Courses assisted{% endif %}</h2>
+      {% for course in courses %}
+        <article class="content course">
+          <h3 class="course-title">{{ course.title | escape }}</h3>
+          <p class="course-meta">
+            {{ course.institution | escape }} · {{ course.level | escape }} ·
+            {% if course.first_year %}{{ course.first_year }}–{% endif %}{{ course.year }}
+            {%- if course.instructor %} · Instructor:
+              {% if course.instructor_url %}
+                <a href="{{ course.instructor_url | escape }}">{{ course.instructor | escape }}</a>
+              {% else %}
+                {{ course.instructor | escape }}
+              {% endif %}
+            {% endif %}
+          </p>
+        </article>
+      {% endfor %}
+    </section>
+  {% endif %}
+{% endfor %}
