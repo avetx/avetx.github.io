@@ -1,0 +1,37 @@
+---
+layout: page
+title: People
+---
+
+{% assign groups = "current,past" | split: "," %}
+{% for group in groups %}
+  {% assign people = site.data.people[group] %}
+  {% if people.size > 0 %}
+    <section aria-labelledby="people-{{ group }}">
+      <h2 id="people-{{ group }}">{% if group == "current" %}Current supervision{% else %}Past supervision{% endif %}</h2>
+      {% for person in people %}
+        <article class="content person">
+          <h3 class="person-name">
+            {% if person.url %}
+              <a href="{{ person.url | escape }}">{{ person.name | escape }}</a>
+            {% else %}
+              {{ person.name | escape }}
+            {% endif %}
+          </h3>
+          <p class="person-meta">
+            {{ person.role | escape }}
+            {%- if person.institution %} · {{ person.institution | escape }}{% endif %}
+            {%- if person.dates %} · {{ person.dates | escape }}{% endif %}
+            {%- if person.co_supervisor %} · Co-supervised with
+              {% if person.co_supervisor_url %}
+                <a href="{{ person.co_supervisor_url | escape }}">{{ person.co_supervisor | escape }}</a>
+              {% else %}
+                {{ person.co_supervisor | escape }}
+              {% endif %}
+            {% endif %}
+          </p>
+        </article>
+      {% endfor %}
+    </section>
+  {% endif %}
+{% endfor %}

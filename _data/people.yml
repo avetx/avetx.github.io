@@ -1,0 +1,35 @@
+current:
+  - name: Eric Hayrapetyan
+    role: Master’s thesis student
+    institution: Yerevan State University
+
+  - name: Gor Melkumyan
+    role: Master’s thesis student
+    institution: Yerevan State University
+
+  - name: Sipan Bareyan
+    role: Parcours recherche student
+    institution: CentraleSupélec
+
+past:
+  - name: Tigran Galstyan
+    url: https://tigrangalstyan.github.io/
+    role: Postdoctoral researcher
+    dates: 2025–2026
+    co_supervisor: Arshak Minasyan
+    co_supervisor_url: https://pointguard0.github.io/
+
+  - name: Gayane Yazeryan
+    role: Master’s thesis student
+    institution: Yerevan State University
+    dates: 2023–2024
+
+  - name: Zhirayr Tovmasyan
+    role: Bachelor’s thesis student
+    institution: Yerevan State University
+    dates: 2023–2024
+
+  - name: Andranik Movsisyan
+    role: Master’s thesis student
+    institution: Yerevan State University
+    dates: 2022–2023

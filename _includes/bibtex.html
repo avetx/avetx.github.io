@@ -1,0 +1,42 @@
+{%- assign entry = include.paper -%}
+{%- case entry.type -%}
+  {%- when 'conference' -%}{%- assign kind = 'inproceedings' -%}
+  {%- when 'journal' -%}{%- assign kind = 'article' -%}
+  {%- when 'thesis' -%}{%- assign kind = 'phdthesis' -%}
+  {%- else -%}{%- assign kind = 'misc' -%}
+{%- endcase -%}
+{%- capture names -%}
+  {%- for person in entry.authors -%}
+    {{- person.bibtex_name | default: person.name -}}
+    {% unless forloop.last %} and {% endunless %}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- capture protected_title -%}{ {{- entry.title -}} }{%- endcapture -%}
+@{{ kind }}{ {{- entry.citekey }},
+  author = { {{- names -}} },
+  title = { {{- protected_title -}} },
+  year = { {{- entry.year -}} },
+{% case entry.type -%}
+{% when 'conference' %}  booktitle = { {{- entry.venue -}} },
+{% when 'journal' %}  journal = { {{- entry.venue -}} },
+{% when 'thesis' %}  school = { {{- entry.venue -}} },
+  month = jun,
+{% endcase -%}
+{% if entry.series == 'PMLR' %}  series = {Proceedings of Machine Learning Research},
+  publisher = {PMLR},
+{% endif -%}
+{% if entry.volume %}  volume = { {{- entry.volume -}} },
+{% endif -%}
+{% if entry.number %}  number = { {{- entry.number -}} },
+{% endif -%}
+{% if entry.pages %}  pages = { {{- entry.pages -}} },
+{% endif -%}
+{% if entry.accepted %}  note = {Accepted},
+{% endif -%}
+{% if entry.doi %}  doi = { {{- entry.doi -}} },
+{% endif -%}
+{% if entry.arxiv %}  eprint = { {{- entry.arxiv -}} },
+  archivePrefix = {arXiv},
+{% endif -%}
+  url = { {{- include.url -}} }
+}

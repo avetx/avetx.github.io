@@ -1,0 +1,301 @@
+- id: spam
+  citekey: karagulyan2026spam
+  type: conference
+  year: 2026
+  title: 'SPAM: Stochastic Proximal Point Method with Momentum Variance Reduction for Non-convex Cross-Device Federated Learning'
+  authors:
+  - name: Avetik Karagulyan
+  - name: Egor Shulgin
+    url: https://shulgin-egor.github.io/
+  - name: Abdurakhmon Sadiev
+    url: https://sadiev.netlify.app/
+  - name: Peter Richtárik
+    bibtex_name: Peter Richt{\'a}rik
+    url: https://richtarik.org/
+  venue: International Conference on Computational Optimization (ICOMP)
+  accepted: true
+  venue_url: https://icomp.cc/#dates
+  links:
+    HTML: https://arxiv.org/html/2405.20127v1
+  arxiv: '2405.20127'
+  abstract: "Cross-device training is a crucial subfield of federated learning, where the number of clients can reach into the billions. Standard approaches and local methods are prone to issues such as client drift and insensitivity to data similarities. We propose a novel algorithm (SPAM) for cross-device federated learning with non-convex losses, which solves both issues. We provide sharp analysis under second-order (Hessian) similarity, a condition satisfied by a variety of machine learning problems in practice. Additionally, we extend our results to the partial participation setting, where a cohort of selected clients communicate with the server at each communication round. Our method is the first in its kind, that does not require the smoothness of the objective and provably benefits from clients having similar data."
+
+- id: matching
+  citekey: galstyan2026matching
+  arxiv: '2607.08628'
+  abstract: "We study the problem of matching two sets of noisy feature vectors when underlying true features are related by an unknown scalar affine transformation. Our method comprises two primary steps. First, we standardize the feature vectors to estimate the unknown scalar affine transformation. Subsequently, we estimate the permutation by minimizing the Least Sum of Logarithms (LSL) between two sets of observations using the estimated transformation.\n  Our main result shows that the unknown permutation can be perfectly recovered given that the minimal separation distance of true feature vectors scales as $\\sqrt{ρ_σ} \\vee (d\\log n)^{1/4} \\vee \\sqrt{\\log n}$, where $d$ is the ambient dimension, $n$ is the sample size, and $ρ_σ$ is the maximal ratio of noise magnitudes. Interestingly, the obtained rate, under mild heteroscedasticity, coincides with that of the non-affine setting. We additionally demonstrate that there exist configurations requiring a larger minimal separation distance for perfect recovery. The latter makes the matching problem more challenging from minimax perspective compared to the non-affine setting.\n  Consequently, we show that in the problem of feature matching, standardizing the data implicitly estimates the scalar affine parameters. As part of our analysis, we prove non-asymptotic concentration bounds for the affine parameter estimators in the presence of heterogeneous noise magnitudes."
+  type: conference
+  year: 2026
+  selected: true
+  title: Perfect Matching Map Recovery Under Unknown Scalar Affine Transformation
+  url: https://proceedings.mlr.press/v337/galstyan26a.html
+  authors:
+  - name: Tigran Galstyan
+    url: https://tigrangalstyan.github.io/
+  - name: Avetik Karagulyan
+  - name: Arshak Minasyan
+    url: https://pointguard0.github.io/
+  venue: Uncertainty in Artificial Intelligence (UAI)
+  series: PMLR
+  volume: 337
+  pages: 1628--1649
+  links:
+    HAL: https://hal.science/hal-05767904
+  pdf: https://raw.githubusercontent.com/mlresearch/v337/main/assets/galstyan26a/galstyan26a.pdf
+
+- id: elf
+  citekey: karagulyan2025elf
+  type: conference
+  year: 2025
+  title: 'ELF: Federated Langevin Algorithms with Primal, Dual and Bidirectional Compression'
+  url: https://proceedings.mlr.press/v286/karagulyan25a.html
+  authors:
+  - name: Avetik Karagulyan
+  - name: Peter Richtárik
+    bibtex_name: Peter Richt{\'a}rik
+    url: https://richtarik.org/
+  venue: Uncertainty in Artificial Intelligence (UAI)
+  arxiv: '2303.04622'
+  abstract: "Federated sampling algorithms have recently gained great popularity in the community of machine learning and statistics. This paper studies variants of such algorithms called Error Feedback Langevin algorithms (ELF). In particular, we analyze the combinations of EF21 and EF21-P with the federated Langevin Monte-Carlo. We propose three algorithms: P-ELF, D-ELF, and B-ELF that use, respectively, primal, dual, and bidirectional compressors. We analyze the proposed methods under Log-Sobolev inequality and provide non-asymptotic convergence guarantees."
+  series: PMLR
+  volume: 286
+  pages: 1965--1989
+  pdf: https://raw.githubusercontent.com/mlresearch/v286/main/assets/karagulyan25a/karagulyan25a.pdf
+
+- id: randomized-midpoint
+  citekey: yu2024randomizedmidpoint
+  type: conference
+  year: 2024
+  title: 'Langevin Monte Carlo for strongly log-concave distributions: Randomized midpoint revisited'
+  url: https://iclr.cc/virtual/2024/poster/18097
+  authors:
+  - name: Lu Yu
+    url: https://sites.google.com/view/luyu-stats
+  - name: Avetik Karagulyan
+  - name: Arnak Dalalyan
+    url: https://adalalyan.github.io/
+  venue: International Conference on Learning Representations (ICLR)
+  arxiv: '2306.08494'
+  abstract: "We revisit the problem of sampling from a target distribution that has a smooth strongly log-concave density everywhere in $\\mathbb R^p$. In this context, if no additional density information is available, the randomized midpoint discretization for the kinetic Langevin diffusion is known to be the most scalable method in high dimensions with large condition numbers. Our main result is a nonasymptotic and easy to compute upper bound on the Wasserstein-2 error of this method. To provide a more thorough explanation of our method for establishing the computable upper bound, we conduct an analysis of the midpoint discretization for the vanilla Langevin process. This analysis helps to clarify the underlying principles and provides valuable insights that we use to establish an improved upper bound for the kinetic Langevin process with the midpoint discretization. Furthermore, by applying these techniques we establish new guarantees for the kinetic Langevin process with Euler discretization, which have a better dependence on the condition number than existing upper bounds."
+  links:
+    OpenReview: https://openreview.net/forum?id=hOxgrGM63n
+  pdf: https://openreview.net/pdf?id=hOxgrGM63n
+
+- id: det-cgd
+  citekey: li2024detcgd
+  type: conference
+  year: 2024
+  selected: true
+  title: 'Det-CGD: Compressed Gradient Descent with Matrix Stepsizes for Non-Convex Optimization'
+  url: https://iclr.cc/virtual/2024/poster/18407
+  authors:
+  - name: Hanmin Li
+    url: https://cemse.kaust.edu.sa/ai/people/person/hanmin-li
+  - name: Avetik Karagulyan
+  - name: Peter Richtárik
+    bibtex_name: Peter Richt{\'a}rik
+    url: https://richtarik.org/
+  venue: International Conference on Learning Representations (ICLR)
+  arxiv: '2305.12568'
+  abstract: "This paper introduces a new method for minimizing matrix-smooth non-convex objectives through the use of novel Compressed Gradient Descent (CGD) algorithms enhanced with a matrix-valued stepsize. The proposed algorithms are theoretically analyzed first in the single-node and subsequently in the distributed settings. Our theoretical results reveal that the matrix stepsize in CGD can capture the objective's structure and lead to faster convergence compared to a scalar stepsize. As a byproduct of our general results, we emphasize the importance of selecting the compression mechanism and the matrix stepsize in a layer-wise manner, taking advantage of model structure. Moreover, we provide theoretical guarantees for free compression, by designing specific layer-wise compressors for the non-convex matrix smooth objectives. Our findings are supported with empirical evidence."
+  links:
+    OpenReview: https://openreview.net/forum?id=ZEZ0CPmoSI
+  pdf: https://openreview.net/pdf?id=ZEZ0CPmoSI
+
+- id: svgd
+  citekey: sun2023svgd
+  type: conference
+  year: 2023
+  title: Convergence of Stein Variational Gradient Descent under a Weaker Smoothness Condition
+  url: https://proceedings.mlr.press/v206/sun23d.html
+  authors:
+  - name: Lukang Sun
+    url: https://cemse.kaust.edu.sa/profiles/lukang-sun
+  - name: Avetik Karagulyan
+  - name: Peter Richtárik
+    bibtex_name: Peter Richt{\'a}rik
+    url: https://richtarik.org/
+  venue: International Conference on Artificial Intelligence and Statistics (AISTATS)
+  series: PMLR
+  volume: 206
+  pages: 3693--3717
+  arxiv: '2206.00508'
+  abstract: "Stein Variational Gradient Descent (SVGD) is an important alternative to the Langevin-type algorithms for sampling from probability distributions of the form $π(x) \\propto \\exp(-V(x))$. In the existing theory of Langevin-type algorithms and SVGD, the potential function $V$ is often assumed to be $L$-smooth. However, this restrictive condition excludes a large class of potential functions such as polynomials of degree greater than $2$. Our paper studies the convergence of the SVGD algorithm for distributions with $(L_0,L_1)$-smooth potentials. This relaxed smoothness assumption was introduced by Zhang et al. [2019a] for the analysis of gradient clipping algorithms. With the help of trajectory-independent auxiliary conditions, we provide a descent lemma establishing that the algorithm decreases the $\\mathrm{KL}$ divergence at each iteration and prove a complexity bound for SVGD in the population limit in terms of the Stein Fisher information."
+  pdf: https://proceedings.mlr.press/v206/sun23d/sun23d.pdf
+
+- id: penalized-langevin
+  citekey: karagulyan2020penalizedlangevin
+  type: conference
+  year: 2020
+  title: Penalized Langevin dynamics with vanishing penalty for smooth and log-concave targets
+  url: https://proceedings.neurips.cc/paper_files/paper/2020/hash/cc75c256acc04ce25a291c4b7a9856c0-Abstract.html
+  authors:
+  - name: Avetik Karagulyan
+  - name: Arnak Dalalyan
+    url: https://adalalyan.github.io/
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  arxiv: '2006.13998'
+  abstract: "We study the problem of sampling from a probability distribution on $\\mathbb R^p$ defined via a convex and smooth potential function. We consider a continuous-time diffusion-type process, termed Penalized Langevin dynamics (PLD), the drift of which is the negative gradient of the potential plus a linear penalty that vanishes when time goes to infinity. An upper bound on the Wasserstein-2 distance between the distribution of the PLD at time $t$ and the target is established. This upper bound highlights the influence of the speed of decay of the penalty on the accuracy of the approximation. As a consequence, considering the low-temperature limit we infer a new nonasymptotic guarantee of convergence of the penalized gradient flow for the optimization problem."
+  pdf: https://proceedings.neurips.cc/paper_files/paper/2020/file/cc75c256acc04ce25a291c4b7a9856c0-Paper.pdf
+  volume: 33
+  pages: 17594--17604
+
+- id: discretized-langevin
+  citekey: dalalyan2022discretizedlangevin
+  type: journal
+  year: 2022
+  title: Bounding the Error of Discretized Langevin Algorithms for Non-Strongly Log-Concave Targets
+  url: https://jmlr.org/papers/v23/20-655.html
+  authors:
+  - name: Arnak S. Dalalyan
+    url: https://adalalyan.github.io/
+  - name: Avetik Karagulyan
+  - name: Lionel Riou-Durand
+    url: https://sites.google.com/view/lionel-riou-durand/about-me
+  venue: Journal of Machine Learning Research
+  volume: 23
+  number: 235
+  pages: 1--38
+  arxiv: '1906.08530'
+  abstract: "In this paper, we provide non-asymptotic upper bounds on the error of sampling from a target density using three schemes of discretized Langevin diffusions. The first scheme is the Langevin Monte Carlo (LMC) algorithm, the Euler discretization of the Langevin diffusion. The second and the third schemes are, respectively, the kinetic Langevin Monte Carlo (KLMC) for differentiable potentials and the kinetic Langevin Monte Carlo for twice-differentiable potentials (KLMC2). The main focus is on the target densities that are smooth and log-concave on $\\mathbb R^p$, but not necessarily strongly log-concave. Bounds on the computational complexity are obtained under two types of smoothness assumption: the potential has a Lipschitz-continuous gradient and the potential has a Lipschitz-continuous Hessian matrix. The error of sampling is measured by Wasserstein-$q$ distances. We advocate for the use of a new dimension-adapted scaling in the definition of the computational complexity, when Wasserstein-$q$ distances are considered. The obtained results show that the number of iterations to achieve a scaled-error smaller than a prescribed value depends only polynomially in the dimension."
+  pdf: https://jmlr.org/papers/volume23/20-655/20-655.pdf
+
+- id: sgd-sampling
+  citekey: karagulyan2019sgdsampling
+  type: journal
+  year: 2019
+  title: Non-Asymptotic Guarantees for Sampling by Stochastic Gradient Descent
+  authors:
+  - name: Avetik Karagulyan
+  venue: Journal of Contemporary Mathematical Analysis (Armenian Academy of Sciences)
+  volume: 54
+  number: 2
+  pages: 71--78
+  arxiv: '1811.00781'
+  abstract: "Sampling from various kinds of distributions is an issue of paramount importance in statistics since it is often the key ingredient for constructing estimators, test procedures or confidence intervals. In many situations, the exact sampling from a given distribution is impossible or computationally expensive and, therefore, one needs to resort to approximate sampling strategies. However, it is only very recently that a mathematical theory providing non-asymptotic guarantees for approximate sampling problem in the high-dimensional settings started to be developed. In this paper we introduce a new mathematical framework that helps to analyze the Stochastic Gradient Descent as a method of sampling, closely related to Langevin Monte-Carlo."
+  doi: 10.3103/S1068362319020031
+
+- id: user-friendly
+  citekey: dalalyan2019userfriendly
+  type: journal
+  year: 2019
+  selected: true
+  title: User-friendly guarantees for the Langevin Monte Carlo with inaccurate gradient
+  authors:
+  - name: Arnak S. Dalalyan
+    url: https://adalalyan.github.io/
+  - name: Avetik Karagulyan
+  venue: Stochastic Processes and their Applications
+  volume: 129
+  number: 12
+  pages: 5278--5311
+  arxiv: '1710.00095'
+  abstract: "In this paper, we study the problem of sampling from a given probability density function that is known to be smooth and strongly log-concave. We analyze several methods of approximate sampling based on discretizations of the (highly overdamped) Langevin diffusion and establish guarantees on its error measured in the Wasserstein-2 distance. Our guarantees improve or extend the state-of-the-art results in three directions. First, we provide an upper bound on the error of the first-order Langevin Monte Carlo (LMC) algorithm with optimized varying step-size. This result has the advantage of being horizon free (we do not need to know in advance the target precision) and to improve by a logarithmic factor the corresponding result for the constant step-size. Second, we study the case where accurate evaluations of the gradient of the log-density are unavailable, but one can have access to approximations of the aforementioned gradient. In such a situation, we consider both deterministic and stochastic approximations of the gradient and provide an upper bound on the sampling error of the first-order LMC that quantifies the impact of the gradient evaluation inaccuracies. Third, we establish upper bounds for two versions of the second-order LMC, which leverage the Hessian of the log-density. We provide nonasymptotic guarantees on the sampling error of these second-order LMCs. These guarantees reveal that the second-order LMC algorithms improve on the first-order LMC in ill-conditioned settings."
+  doi: 10.1016/j.spa.2019.02.016
+
+- id: mean-field-games
+  citekey: almayouf2017meanfieldgames
+  arxiv: '1511.06999'
+  abstract: "Here, we consider a regularized mean-field game model that features a low-order regularization. We prove the existence of solutions with positive density. To do so, we combine a priori estimates with the continuation method. In contrast with high-order regularizations, the low-order regularizations are easier to implement numerically. Moreover, our methods give a theoretical foundation for this approach."
+  type: journal
+  year: 2017
+  title: Existence of positive solutions for an approximation of stationary mean-field games
+  authors:
+  - name: Nojood Almayouf
+    url: https://cemse.kaust.edu.sa/profiles/nojood-almayouf
+  - name: Elena Bachini
+    url: https://www.researchgate.net/profile/Elena-Bachini
+  - name: Andreia Chapouto
+    url: https://www.maths.ed.ac.uk/~achapouto/
+  - name: Rita Ferreira
+    url: https://www.researchgate.net/profile/Rita-Ferreira-13
+  - name: Diogo Gomes
+    url: https://www.researchgate.net/profile/Diogo-Gomes-8
+  - name: Daniela Jordão
+    bibtex_name: Daniela Jord{\~a}o
+    url: https://www.researchgate.net/profile/Daniela-Jordao
+  - name: David Evangelista Junior
+    bibtex_name: Evangelista Junior, David
+    url: https://www.researchgate.net/profile/David-Evangelista
+  - name: Avetik Karagulyan
+  - name: Juan Monasterio
+    url: https://www.researchgate.net/profile/Juan-De-Monasterio
+  - name: Levon Nurbekyan
+    url: https://www.math.emory.edu/people/faculty/individual.php?NUM=736
+  - name: Giorgia Pagliar
+  - name: Marco Piccirilli
+  - name: Sagar Pratapsi
+  - name: Mariana Prazeres
+    url: https://www.researchgate.net/profile/Mariana-Prazeres
+  - name: João Reis
+    bibtex_name: Jo{\~a}o Reis
+    url: https://pt.linkedin.com/in/jo%C3%A3o-reis-b4307ab6
+  - name: André Rodrigues
+    bibtex_name: Andr{\'e} Rodrigues
+  - name: Orlando Romero
+    url: https://scholar.google.com/citations?user=UfQg91QAAAAJ
+  - name: Maria Sargsyan
+  - name: Tommaso Seneci
+  - name: Chuliang Song
+    url: https://www.clsong.com/team/
+  - name: Kengo Terai
+    url: https://www.researchgate.net/profile/Kengo-Terai-2
+  - name: Ryota Tomisaki
+  - name: Hector Velasco-Perez
+    url: https://www.linkedin.com/in/hector-velasco-perez-87599913a
+  - name: Vardan Voskanyan
+    url: https://www.researchgate.net/profile/Vardan-Voskanyan
+  - name: Xianjin Yang
+  venue: Involve, a Journal of Mathematics
+  volume: 10
+  number: 3
+  pages: 473--493
+  doi: 10.2140/involve.2017.10.473
+  pdf: https://msp.org/involve/2017/10-3/involve-v10-n3-p07-p.pdf
+
+- id: thesis
+  abstract: >-
+    Sampling from probability distributions is a problem of significant importance in Statistics and Machine Learning. The approaches for the latter can be roughly classified into two main categories, that is the frequentist and the Bayesian. The first is the MLE or ERM which boils down to optimization, while the other requires the integration of the posterior distribution. Approximate sampling methods are hence applied to estimate the integral. In this manuscript, we focus mainly on Langevin sampling which is based on discretizations of Langevin SDEs. The first half of the introductory part presents the general mathematical framework of statistics and optimization, while the rest aims at the historical background and mathematical development of sampling algorithms. The first main contribution provides non-asymptotic bounds on convergence LMC in Wasserstein error. We first prove the bounds for LMC with the time-varying step. Then we establish bounds in the case when the gradient is available with a noise. In the end, we study the convergence of two versions of discretization, when the Hessian of the potential is regular. In the second main contribution, we study the sampling from log-concave (non-strongly) distributions using LMC, KLMC, and KLMC with higher-order discretization. We propose a constant square penalty for the potential function. We then prove non-asymptotic bounds in Wasserstein distances and provide the optimal choice of the penalization parameter. In the end, we highlight the importance of scaling the error for different error measures. The third main contribution focuses on the convergence properties of convex Langevin diffusions. We propose to penalize the drift with a linear term that vanishes over time. Explicit bounds on the convergence error in Wasserstein distance are proposed for the Penalized Langevin Dynamics and Penalized Kinetic Langevin Dynamics. Also, similar bounds are proved for the Gradient Flow of convex functions.
+  citekey: karagulyan2021thesis
+  type: thesis
+  year: 2021
+  title: Sampling with the Langevin Monte-Carlo
+  url: https://www.researchgate.net/publication/352722946_Sampling_with_the_Langevin_Monte-Carlo
+  authors:
+  - name: Avetik Karagulyan
+  venue: Institut Polytechnique de Paris
+  month: 1 June
+  supervisor:
+    name: Arnak Dalalyan
+    url: https://adalalyan.github.io/
+
+- id: average-smoothness
+  citekey: dalalyan2026averagesmoothness
+  type: preprint
+  year: 2026
+  title: Improved Guarantees for Langevin Monte Carlo with Average Smoothness
+  authors:
+  - name: Arnak S. Dalalyan
+    url: https://adalalyan.github.io/
+  - name: Avetik Karagulyan
+  arxiv: '2605.31413'
+  abstract: "We establish improved nonasymptotic bounds for Langevin Monte Carlo in the strongly log-concave setting, when the error is measured by the Wasserstein distance. The main result shows that the discretization error is governed by an average coordinate-wise smoothness constant, rather than by the usual global smoothness constant. The proof is short and probabilistic, and relies on a refined use of the synchronous coupling. We further show that the same ideas lead to improved bounds for variable step sizes, for potentials whose Laplacian is Lipschitz-continuous, and for finite-sum problems sampled by stochastic-gradient Langevin dynamics with fixed point control variates. In the Laplacian-smooth case, the usual Hessian-Lipschitz contribution is replaced by a weaker trace-type third-order smoothness quantity. In the finite-sum setting, the resulting SGLD bound improves the dependence on the root mean square smoothness of the component functions. Applications to generalized linear models with Gaussian design show that these refinements can yield substantial, dimension-dependent improvements over previously known bounds, especially for correlated covariates."
+
+- id: marina
+  citekey: li2023marina
+  type: preprint
+  year: 2023
+  title: Variance Reduced Distributed Non-Convex Optimization Using Matrix Stepsizes
+  authors:
+  - name: Hanmin Li
+    url: https://cemse.kaust.edu.sa/ai/people/person/hanmin-li
+  - name: Avetik Karagulyan
+  - name: Peter Richtárik
+    bibtex_name: Peter Richt{\'a}rik
+    url: https://richtarik.org/
+  arxiv: '2310.04614'
+  abstract: "Matrix-stepsized gradient descent algorithms have been shown to have superior performance in non-convex optimization problems compared to their scalar counterparts. The det-CGD algorithm, as introduced by Li et al. (2023), leverages matrix stepsizes to perform compressed gradient descent for non-convex objectives and matrix-smooth problems in a federated manner. The authors establish the algorithm's convergence to a neighborhood of a weighted stationarity point under a convex condition for the symmetric and positive-definite matrix stepsize. In this paper, we propose two variance-reduced versions of the det-CGD algorithm, incorporating MARINA and DASHA methods. Notably, we establish theoretically and empirically, that det-MARINA and det-DASHA outperform MARINA, DASHA and the distributed det-CGD algorithms in terms of iteration and communication complexities."
+  details: revised October 2024
+  links:
+    Workshop version: https://openreview.net/forum?id=YqqWQP8POe
+    FL@FM 2023: https://federated-learning.org/fl@fm-neurips-2023/

@@ -1,0 +1,68 @@
+{% assign pub = include.paper %}
+{% assign arxiv_url = 'https://arxiv.org/abs/' | append: pub.arxiv %}
+{% assign title_url = pub.url | default: arxiv_url %}
+{% if pub.doi %}
+  {% assign title_url = 'https://doi.org/' | append: pub.doi %}
+{% endif %}
+{% assign pdf_url = pub.pdf %}
+{% if pub.arxiv and pdf_url == nil %}
+  {% assign pdf_url = 'https://arxiv.org/pdf/' | append: pub.arxiv %}
+{% endif %}
+<div class="content paper" id="{{ pub.id }}">
+  <a href="{{ title_url | escape }}">{{ pub.title | escape }}</a>
+  <p>
+    {% for author in pub.authors -%}
+      {% if author.name == site.author.name -%}
+        <strong>{{ author.name | escape }}</strong>
+      {%- elsif author.url and include.compact != true -%}
+        <a href="{{ author.url | escape }}">{{ author.name | escape }}</a>
+      {%- else -%}
+        {{ author.name | escape }}
+      {%- endif -%}
+      {% unless forloop.last %}, {% endunless %}
+    {%- endfor %}<br>
+    {% if pub.supervisor %}
+      Supervised by <a href="{{ pub.supervisor.url | escape }}">{{ pub.supervisor.name | escape }}</a><br>
+    {% endif %}
+    <i>
+      {%- if pub.accepted %}Accepted at the {% endif -%}
+      {% if pub.venue_url -%}
+        <a href="{{ pub.venue_url | escape }}">{{ pub.venue | escape }}</a>
+      {%- elsif pub.type == 'preprint' -%}
+        arXiv:{{ pub.arxiv }}
+      {%- else -%}
+        {{ pub.venue | escape }}
+      {%- endif %}, {% if pub.month %}{{ pub.month }} {% endif %}{{ pub.year }}</i>{% unless include.compact %}
+      {%- if pub.volume %}, {% if pub.series %}{{ pub.series }}{% else %}Vol.{% endif %} {{ pub.volume }}
+        {%- if pub.number %}, no. {{ pub.number }}{% endif %}
+        {%- if pub.pages %}, pp. {{ pub.pages | replace: '--', '–' }}{% endif %}
+      {%- endif %}
+      {%- if pub.details %}, {{ pub.details | escape }}{% endif %}
+      {% if pdf_url or pub.arxiv or pub.type == 'thesis' %}
+        <span class="paper-links">
+          {% if pdf_url %}<a href="{{ pdf_url | escape }}">PDF</a>{% endif %}
+          {% if pub.arxiv %}
+            <a href="{{ arxiv_url | escape }}">arXiv</a>
+          {% elsif pub.type == 'thesis' %}
+            <a href="{{ title_url | escape }}">ResearchGate</a>
+          {% endif %}
+        </span>
+      {% endif %}
+    {% endunless %}
+  </p>
+  {% unless include.compact %}
+    {% if pub.abstract %}
+      <details class="paper-panel" id="{{ pub.id }}-abstract">
+        <summary>Abstract</summary>
+        <div class="original-abstract"><p>{{ pub.abstract | escape }}</p></div>
+      </details>
+    {% endif %}
+    {% capture citation %}{% include bibtex.html paper=pub url=title_url %}{% endcapture %}
+    <details class="paper-panel" id="{{ pub.id }}-bibtex">
+      <summary>BibTeX</summary>
+      <pre><code>{{ citation | strip | escape }}</code></pre>
+      <button type="button" class="copy-citation" hidden>Copy BibTeX</button>
+      <span class="copy-status" role="status"></span>
+    </details>
+  {% endunless %}
+</div>

@@ -1,0 +1,67 @@
+courses:
+  - title: Introduction à l'apprentissage statistique
+    institution: ENSAE Paris
+    level: M2
+    first_year: 2025
+    year: 2026
+
+assistantships:
+  - title: Introduction to Statistical Learning
+    institution: Télécom Paris
+    level: M1
+    first_year: 2025
+    year: 2026
+    instructor: Yann Issartel
+    instructor_url: https://yannissar.github.io/
+
+  - title: Introduction to Machine Learning
+    institution: ENSAE Paris
+    level: M1
+    year: 2021
+    instructor: Vianney Perchet
+    instructor_url: https://vianney.ai/
+
+  - title: Probability Theory
+    institution: ENSAE Paris
+    level: L3
+    first_year: 2019
+    year: 2020
+    instructor: Victor-Emmanuel Brunel
+    instructor_url: https://researchportal.ip-paris.fr/en/persons/victor-emmanuel-brunel/
+
+  - title: Statistics 1
+    institution: ENSAE Paris
+    level: M1
+    year: 2020
+    instructor: Arnak Dalalyan
+    instructor_url: https://adalalyan.github.io/
+
+  - title: Measure Theory
+    institution: ENSAE Paris
+    level: L3
+    first_year: 2018
+    year: 2020
+    instructor: Arnak Dalalyan
+    instructor_url: https://adalalyan.github.io/
+
+  - title: Functional and Convex Analysis
+    institution: ENSAE Paris
+    level: L3
+    first_year: 2018
+    year: 2019
+    instructor: Nicolas Marie
+    instructor_url: https://sites.google.com/site/nmariemath/
+
+  - title: Statistics
+    institution: American University of Armenia
+    level: Third-year undergraduate
+    year: 2017
+    instructor: Michael Poghosyan
+    instructor_url: https://people.aua.am/team_member/michael-poghosyan/
+
+  - title: Probability Theory
+    institution: American University of Armenia
+    level: Third-year undergraduate
+    year: 2016
+    instructor: Michael Poghosyan
+    instructor_url: https://people.aua.am/team_member/michael-poghosyan/

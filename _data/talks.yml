@@ -1,0 +1,243 @@
+- date: "2026-09-11"
+  title: Improved Guarantees for Langevin Monte Carlo with Average Smoothness
+  type: Invited talk
+  event: MARS Annual Symposium
+  event_url: https://mher-safaryan.github.io/MARS_Symposium_2026/speakers/
+  location: Lancaster University, UK
+  publication: average-smoothness
+
+- date: "2026-07-12"
+  end_date: "2026-07-19"
+  title: Langevin Sampling and Stochastic Optimization
+  type: Lectures
+  event: Summer School on Statistics and Learning Theory
+  event_url: https://armxss.com/slt2026/#program
+  location: Aghveran, Armenia
+
+- date: "2025-11-21"
+  title: Federated Langevin Algorithms with Primal, Dual and Bidirectional Compression
+  type: Invited talk
+  event: Department of Statistics, University of Oxford
+  event_url: https://www.stats.ox.ac.uk/
+  location: Oxford, UK
+  publication: elf
+
+- date: "2025-10-02"
+  title: Federated Langevin Algorithms with Primal, Dual and Bidirectional Compression
+  type: Invited talk
+  event: Fédération des Mathématiques de CentraleSupélec
+  event_url: https://fd-math.pages.centralesupelec.fr/
+  location: Gif-sur-Yvette, France
+  publication: elf
+
+- date: "2025-07-21"
+  end_date: "2025-07-25"
+  title: Federated Langevin Algorithms with Primal, Dual and Bidirectional Compression
+  type: Poster
+  event: Uncertainty in Artificial Intelligence (UAI)
+  event_url: https://www.auai.org/uai2025/
+  location: Brazil
+  publication: elf
+
+- date: "2025-06-26"
+  end_date: "2025-07-03"
+  title: Stochastic Proximal Point Method with Momentum Variance Reduction for Non-convex Cross-Device Federated Learning
+  type: Invited talk
+  event: EUROPT 2025
+  event_url: https://europt2025.org/
+  location: Southampton, UK
+  publication: spam
+
+- date: "2025-03-13"
+  title: "SPAM: Stochastic Proximal Point Method with Momentum Variance Reduction for Non-convex Cross-Device Federated Learning"
+  type: Talk
+  event: Séminaire d'Automatique du Plateau de Saclay
+  event_url: https://icode-seminars.github.io/
+  location: L2S, France
+  publication: spam
+
+- date: "2025-02-07"
+  title: "ELF: Federated Langevin Algorithms with Primal, Dual and Bidirectional Compression"
+  type: Talk
+  event: The Paris-Saclay Signal Seminar (Scube)
+  event_url: https://s3-seminar.github.io/
+  location: L2S, France
+  publication: elf
+
+- date: "2024-05-09"
+  title: "Langevin Monte Carlo for strongly log-concave distributions: Randomized midpoint revisited"
+  type: Poster
+  event: International Conference on Learning Representations (ICLR)
+  event_url: https://iclr.cc/virtual/2024/poster/18097
+  location: Vienna, Austria
+  publication: randomized-midpoint
+
+- date: "2024-05-07"
+  title: "Det-CGD: Compressed Gradient Descent with Matrix Stepsizes for Non-Convex Optimization"
+  type: Poster
+  event: International Conference on Learning Representations (ICLR)
+  event_url: https://iclr.cc/virtual/2024/poster/18407
+  location: Vienna, Austria
+  publication: det-cgd
+
+- date: "2023-07-28"
+  title: "ELF: Federated Langevin Algorithms with Primal, Dual and Bidirectional Compression"
+  type: Poster
+  event: "ICML workshop on Federated Learning and Analytics in Practice: Algorithms, Systems, Applications, and Opportunities"
+  event_url: https://icml.cc/Conferences/2023/Schedule?showEvent=21473
+  location: Honolulu, Hawaii, USA
+  publication: elf
+
+- date: "2023-07-09"
+  end_date: "2023-07-15"
+  title: "ELF: Federated Langevin Algorithms with Primal, Dual and Bidirectional Compression"
+  type: Invited talk
+  event: Summer School on Statistics and Learning Theory
+  location: Tsaghkadzor, Armenia
+  publication: elf
+
+- date: "2023-07-03"
+  end_date: "2023-07-07"
+  title: "ELF: Federated Langevin Algorithms with Primal, Dual and Bidirectional Compression"
+  type: Talk
+  event: 3rd Conference on Mathematics in Armenia
+  event_url: http://mathconf.sci.am/index.html
+  location: Yerevan State University, Armenia
+  publication: elf
+
+- date: "2023-05-30"
+  end_date: "2023-06-03"
+  title: Convergence of Stein Variational Gradient Descent under a Weaker Smoothness Condition
+  type: Talk
+  event: SIAM Optimization 23
+  event_url: https://www.siam.org/conferences-events/past-event-archive/op23/
+  location: Seattle, USA
+  publication: svgd
+  note: Co-organized the mini-symposium “Wasserstein Gradient Flows and Applications” with Anna Korba and Adil Salim.
+
+- date: "2023-04-25"
+  end_date: "2023-04-27"
+  title: Convergence of Stein Variational Gradient Descent under a Weaker Smoothness Condition
+  type: Poster
+  event: International Conference on Artificial Intelligence and Statistics (AISTATS)
+  event_url: https://aistats.org/aistats2023/accepted.html
+  location: Valencia, Spain
+  publication: svgd
+
+- date: "2023-02-19"
+  end_date: "2023-02-21"
+  title: Convergence of Stein Variational Gradient Descent under a Weaker Smoothness Condition
+  type: Poster
+  event: Rising Stars in AI Symposium
+  location: KAUST, Saudi Arabia
+  publication: svgd
+
+- date: "2022-11-04"
+  title: Convergence of Stein Variational Gradient Descent under a Weaker Smoothness Condition
+  type: Talk
+  event: Quantitative Methods Area Seminar
+  location: Krannert School of Management, Purdue University (online)
+  publication: svgd
+
+- date: "2022-07-04"
+  end_date: "2022-07-29"
+  title: Convergence of Stein Variational Gradient Descent under a Weaker Smoothness Condition
+  type: Poster
+  event: Statistical Physics and Machine Learning
+  event_url: https://leshouches2022.github.io
+  location: Les Houches, France
+  publication: svgd
+
+- date: "2022-06-19"
+  end_date: "2022-06-24"
+  title: Convergence of Stein Variational Gradient Descent under a Weaker Smoothness Condition
+  type: Poster
+  event: International Symposium on Non-parametric Statistics
+  event_url: http://cyprusconferences.org/isnps2022/
+  location: Paphos, Cyprus
+  publication: svgd
+
+- date: "2022-06-13"
+  end_date: "2022-06-16"
+  title: Convergence of Stein Variational Gradient Descent under a Weaker Smoothness Condition
+  type: Poster
+  event: Conference on the Mathematics for Complex Data
+  event_url: https://www.math-stockholm.se/en/kalender/mathematics-of-complex-data-1.1147202
+  location: Stockholm, Sweden
+  publication: svgd
+
+- date: "2021-08-25"
+  end_date: "2021-08-27"
+  title: Penalized Langevin dynamics
+  type: Talk
+  event: Journées MAS de la Société de Mathématiques Appliquées et Industrielles
+  event_url: https://mas2020.sciencesconf.org/
+  publication: penalized-langevin
+
+- date: "2020-12-14"
+  end_date: "2020-12-18"
+  title: Penalized Langevin dynamics with vanishing penalty for smooth and log-concave targets
+  type: Talk
+  event: Meetings in Mathematical Statistics
+  event_url: https://conferences.cirm-math.fr/2536.html
+  location: Luminy, France
+  publication: penalized-langevin
+
+- date: "2020-12-06"
+  end_date: "2020-12-12"
+  title: Penalized Langevin dynamics with vanishing penalty for smooth and log-concave targets
+  type: Poster
+  event: 34th Conference on Neural Information Processing Systems (NeurIPS)
+  event_url: https://neurips.cc/Conferences/2020
+  location: Vancouver, Canada
+  publication: penalized-langevin
+
+- date: "2020-07-26"
+  end_date: "2020-07-31"
+  title: Statistical Inference via Langevin Dynamics
+  type: Talk
+  event: Joint Structures and Common Foundations of Statistical Physics, Information Geometry and Inference for Learning (SPIGL’20)
+  event_url: https://franknielsen.github.io/SPIG-LesHouches2020/
+  location: Les Houches, France
+
+- date: "2020-03-09"
+  end_date: "2020-03-13"
+  type: Conference participation
+  event: Optimization for Machine Learning
+  event_url: https://conferences.cirm-math.fr/2133.html
+  location: Luminy, France
+
+- date: "2019-12-16"
+  end_date: "2019-12-20"
+  type: Conference participation
+  event: Meeting in Mathematical Statistics
+  event_url: https://conferences.cirm-math.fr/2070.html
+  location: Luminy, France
+
+- date: "2019-04"
+  title: Non-Asymptotic results for Sampling with Langevin Monte-Carlo
+  type: Talk
+  event: Seminar at Télécom ParisTech
+  location: Paris, France
+
+- date: "2019-04-01"
+  end_date: "2019-04-05"
+  title: User-friendly guarantees for the Langevin Monte Carlo
+  type: Talk
+  event: 8èmes Rencontres des Jeunes Statisticiens (RJS 2019)
+  event_url: https://www.sfds.asso.fr/newsletter-1108-185bbe6b6af406ee5aac9cb90682b8fc
+  location: Porquerolles, France
+  publication: user-friendly
+
+- date: "2019-03-19"
+  end_date: "2019-03-22"
+  type: Poster
+  event: "YES X: Understanding Deep Learning: Generalization, Approximation and Optimization"
+  event_url: https://www.eurandom.tue.nl/event/yes-x-deep-learning-foundations/
+  location: Eindhoven, Netherlands
+
+- date: "2018-06"
+  title: Noisy Langevin Monte-Carlo
+  type: Talk
+  event: Seminar at Yerevan State University
+  location: Yerevan, Armenia
